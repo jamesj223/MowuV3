@@ -83,18 +83,21 @@
       - Token protection scales by bracket (e.g. none B1–B2, ward 1 B3, ward 2 / hexproof B4–B5).
       - Scholar Mowu accelerates it: start with "+1 extra study counter" rather than doubling (doubling compounds
         and makes him swingy).
-      - Leaning: the token is a creature with P/T = study counters (it *is* the scaling finisher), with
-        **milestone** lessons that don't remove counters ("whenever it reaches 3, 6, 9… you discard a card at
-        random"). Ping-per-study-counter and scaling permanents key off the token.
+      - Decided (owner): the token is a **noncreature artifact or enchantment** (a creature from the start would
+        attack early as a 2/2 into blockers). A separate late-game card can **animate** it as the finisher, e.g.
+        "Awaken the Archive: your Knowledge token becomes an X/X creature, where X is its study counters."
+        Lessons are **milestones** that don't remove counters ("whenever it reaches 3, 6, 9… you discard a card
+        at random"). Ping-per-study-counter and scaling permanents key off the token.
       - Power is split across two targets (token = progress, Scholar = accelerator). All effects are printed text
         on permanents (ADR-019).
     - *Archmage*: no tutoring (there's no hand). "Paint by numbers": once a piece is available and affordable it's a
       priority play (like his commander), with per-piece min turns tuned so B4 assembles ~T4 and resolves ~T5.
       Tutor design (owner, 2026-12-15; replaces the tutor-permanent idea, since tutors are spells): his tutor is a
-      normal spell naming the next missing piece. Resolves: that piece is his priority play next turn. Countered:
-      he can't cast any combo piece this turn or next; after that, normal rules. Show both states in the combo
-      banner ("Mowu tutored for piece B: arrives next turn" / "Tutor countered: no combo pieces until turn N") so
-      the flag is telegraphed, not hidden.
+      normal spell, "Mowu searches for a combo piece" (no specific piece named, no banner, no "hand" for the player
+      to track). Resolves: a missing piece is his priority play next turn. Countered: he can't cast combo pieces
+      this turn or next; after that, normal rules. Put the lockout on the card as reminder text, e.g. "(If this
+      spell is countered, Mowu can't cast combo pieces this turn or next turn.)", so it's transparent without
+      the app announcing anything.
     - *Tax Collector*: slow kill turn is fine: his win is a lock-out (taxes / resource advantage), not damage.
       Possible extra sim metric: "tax pressure" (total tax per spell in play by the expected turn).
     - *Consistency*: owner wants Mowus not too varied in speed/power, but games shouldn't feel the same. Cause:
