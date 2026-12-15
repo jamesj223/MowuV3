@@ -78,7 +78,7 @@ export const bracketMultiplier = (bracket: CommanderBracket): number => {
   }
 };
 
-/** A value per bracket. Custom plays like Core (B2); Solitaire never casts. */
+/** A value per bracket. Custom plays like Battlecruiser (B2); Solitaire never casts. */
 export const perBracket = <T,>(b1: T, b2: T, b3: T, b4: T, b5: T): Record<CommanderBracket, T> => ({
   b1, b2, b3, b4, b5, custom: b2, off: b2,
 });

@@ -94,7 +94,7 @@
 - **Decision**: Cards declare a `counterType`: `'plus-one'` (+1/+1 counters added to P/T) or `'swarm'` (number of bodies; each attacks). Cards without one show no counter controls.
 - **Rationale**: ADR/feedback item 6 left counter meaning up to the user, so counters never affected combat.
 
-## ADR-017: Bracket Definitions Quoted from Wizards (Oct 2025 Update)
+## ADR-017: Bracket Definitions Quoted from Wizards (Oct 2025 Update) — *superseded by ADR-026*
 - **Date**: 2026-11-16
 - **Decision**: Bracket names, "players expect" bullets and turn expectations in `src/types/game.ts` are quoted verbatim from Wizards' *Commander Brackets Beta Update – October 21, 2025*. The turn expectation is stored as `minTurns` (9 / 8 / 6 / 4 / none for cEDH). Core (B2) is no longer described in terms of precons, matching that update. The victory screen originally compared the winning turn to `minTurns`; see ADR-020 for the current neutral display.
 - **Rationale**: Earlier LLM-written descriptions invented turn ranges (e.g. "11–14+", "2–4") and tied brackets to precons. Supersedes ADR-007 and the turn targets in `PHASE-2-PLAN.md`.
@@ -115,7 +115,7 @@
 
 ## ADR-020: Victory Screen Shows Bracket Stats Without a Verdict
 - **Date**: 2026-11-17
-- **Decision**: The victory screen shows the bracket, its official expected game length (minimum turns, e.g. "8+ turns") and the winning turn, with no wording or colour judgement. Supersedes the "faster than this bracket expects" message from ADR-017.
+- **Decision**: The victory screen shows the bracket, its official expected game length (e.g. "~8 turns" since ADR-026; originally "8+ turns") and the winning turn, with no wording or colour judgement. Supersedes the "faster than this bracket expects" message from ADR-017.
 - **Rationale**: Owner preference for neutral, matter-of-fact information; wins that are too fast and too slow are both visible. Wizards gives no upper bound, so no range is invented.
 
 ## ADR-021: Command Zone Rules for Mowu's Commander
@@ -142,3 +142,8 @@
 - **Date**: 2026-11-18
 - **Decision**: (1) Mowu's attackers without Vigilance (printed or granted) are tapped after his combat and untap at the start of his next turn, so they can't block on the player's turn. (2) Only Mowu's untapped creatures with "Blocks if able" block: each blocks a different attacker it can legally block, the player's biggest first; extras double up on the biggest. Nothing else of his blocks, including his commander. (3) Swarm tokens (Pup Soldiers, Toxic Spores) can't block. (4) Engine commanders whose value is their text (Scholar, Archmage) and Chair-Sitting Mowu have Defender, so they don't attack either.
 - **Rationale**: Owner playtest (Jodah vs Warlord, B3): deciding who blocks what, and whether creatures that attacked could block, was the main source of friction. One written rule, applied by the player, keeps it quick; app-assisted blocking is planned with the Phase 4 combat screen.
+
+## ADR-026: Bracket Definitions Quoted from Wizards (Dec 14, 2026 Beta)
+- **Date**: 2026-12-15
+- **Decision**: Bracket data in `src/types/game.ts` is quoted verbatim from Wizards' Commander Brackets beta graphic of December 14, 2026: names (Exhibition, Battlecruiser, Clash, High-Power, Unlimited), "players expect" text, turn expectations ("Around 9 / 8 / 7 / 5 turns of setup before losing"; Unlimited "Games could end on any turn"), deck restrictions ("Unless agreed upon"), the "the difference is" steps (Synergy, Game Changers, Fast Mana, No Restrictions) and the expressive (1–3) / competitive (4–5) split. The turn expectation is now an approximate target (`expectedTurns`, shown as "~N turns"), no longer a minimum. Bracket ids `b1`–`b5` are unchanged, so saved games and match history need no migration. Supersedes ADR-017.
+- **Rationale**: Keep the app aligned with the official system; the owner supplied the graphic. Note for tuning: the Clash and High-Power targets moved later (6→7, 4→5 turns).

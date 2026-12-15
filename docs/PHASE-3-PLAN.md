@@ -50,10 +50,10 @@ budget(turn, bracket) = turn + ramp(bracket, turn)        (capped, e.g. at 10)
 | Bracket | Ramp (proposal) | Feel |
 | --- | --- | --- |
 | B1 Exhibition | +0 | Slow, quirky |
-| B2 Core | +0 | Fair, on-curve |
-| B3 Upgraded | +1 from turn 3 | One step ahead |
-| B4 Optimized | +1 from turn 2, +2 from turn 4 | Fast mana |
-| B5 cEDH | +2 from turn 1 | Explosive from the start |
+| B2 Battlecruiser | +0 | Fair, on-curve |
+| B3 Clash | +1 from turn 3 | One step ahead |
+| B4 High-Power | +1 from turn 2, +2 from turn 4 | Fast mana |
+| B5 Unlimited | +2 from turn 1 | Explosive from the start |
 
 Cards already have mana costs; their **mana value** (parsed from `manaCost`) is what they cost from the budget.
 Mowu spends the budget each turn on one main play plus cheaper extras if mana remains.
@@ -149,7 +149,7 @@ first, then the cards you'll see most often.
 
 - One file, `src/data/tuning.ts`: ramp table, budget cap, scaling multipliers, signature-play cooldowns, combo
   speed. No magic numbers in card definitions.
-- Target: a typical deck for a bracket should be able to win a little after the bracket's `minTurns`, with
+- Target: a typical deck for a bracket should be able to win around the bracket's `expectedTurns` (Dec 2026: ~9 / 8 / 7 / 5), with
   Mowu's pressure mattering but not dictating the game.
 - Measure with real games: match history already stores bracket and turns. Add a per-bracket view to Stats
   ("B3: 12 games, median win turn 7"). No auto-tuning; you adjust `tuning.ts`.

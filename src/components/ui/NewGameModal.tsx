@@ -191,24 +191,43 @@ export const NewGameModal: React.FC<NewGameModalProps> = ({ isOpen, onClose }) =
               </button>
             </div>
 
-            {/* Official expectations for the selected bracket */}
-            {COMMANDER_BRACKETS[selectedBracket].expectations.length > 0 && (
-              <div className="mt-2.5 p-3 rounded-xl bg-neutral-950/60 border border-neutral-800 text-[11px] text-neutral-400">
-                <p className="font-semibold text-neutral-300 mb-1">
-                  {COMMANDER_BRACKETS[selectedBracket].name}: players expect
-                </p>
-                <ul className="list-disc list-inside space-y-0.5">
-                  {COMMANDER_BRACKETS[selectedBracket].expectations.map((e) => (
-                    <li key={e}>{e}</li>
-                  ))}
-                </ul>
-                <p className="mt-1.5 text-neutral-500">
-                  {COMMANDER_BRACKETS[selectedBracket].minTurns !== null
-                    ? `Expect to play at least ${COMMANDER_BRACKETS[selectedBracket].minTurns} turns before you win or lose.`
-                    : 'These games could end on any turn.'}
-                </p>
-              </div>
-            )}
+            {/* Official expectations for the selected bracket (Wizards, Dec 2026) */}
+            {COMMANDER_BRACKETS[selectedBracket].expectations.length > 0 && (() => {
+              const conf = COMMANDER_BRACKETS[selectedBracket];
+              return (
+                <div className="mt-2.5 p-3 rounded-xl bg-neutral-950/60 border border-neutral-800 text-[11px] text-neutral-400">
+                  <p className="font-semibold text-neutral-300 mb-1">
+                    {conf.name}: players expect
+                    {conf.style && (
+                      <span className="ml-2 font-normal text-neutral-500">
+                        ({conf.style === 'expressive' ? 'expressive' : 'competitive'} deck building)
+                      </span>
+                    )}
+                  </p>
+                  <ul className="list-disc list-inside space-y-0.5">
+                    {conf.expectations.map((e) => (
+                      <li key={e}>{e}</li>
+                    ))}
+                    <li>{conf.turnExpectation}</li>
+                  </ul>
+                  {conf.restrictions.length > 0 && (
+                    <>
+                      <p className="font-semibold text-neutral-300 mt-2 mb-1">Unless agreed upon</p>
+                      <ul className="list-disc list-inside space-y-0.5">
+                        {conf.restrictions.map((r) => (
+                          <li key={r}>{r}</li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                  {conf.differenceToNext && (
+                    <p className="mt-2 text-neutral-500">
+                      Next bracket up: the difference is <span className="text-neutral-300">{conf.differenceToNext}</span>.
+                    </p>
+                  )}
+                </div>
+              );
+            })()}
 
             {selectedBracket === 'custom' && (
               <div className="mt-2.5 flex items-center gap-2 p-2.5 rounded-xl bg-neutral-950 border border-neutral-800">

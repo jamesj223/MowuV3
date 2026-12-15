@@ -78,19 +78,19 @@ The flag button in the navbar concedes the game and logs a loss for the current 
 
 ## Brackets
 
-Brackets follow Wizards of the Coast's Commander Brackets, as revised in the
-[October 21, 2025 update](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025).
-Each bracket says how many turns you should expect to play before anyone wins or loses. The victory screen
-shows that expectation next to the turn you actually won on, so you can see at a glance whether a deck is
-winning faster or slower than its bracket suggests.
+Brackets follow Wizards of the Coast's Commander Brackets, as revised in the **December 14, 2026 beta**
+(names, "players expect" text, turn expectations and deck restrictions, quoted in `src/types/game.ts`; see
+ADR-026). Each bracket says roughly how many turns of setup to expect before anyone loses. The victory screen
+shows that next to the turn you actually won on, so you can see at a glance whether a deck is winning faster
+or slower than its bracket suggests.
 
-| Bracket | Expect to play at least | Mowu casts | Mowu's mana (ramp) |
+| Bracket | Around N turns of setup before losing | Mowu casts | Mowu's mana (ramp) |
 | --- | --- | --- | --- |
-| 1: Exhibition | 9 turns | every 6 turns | turn number |
-| 2: Core | 8 turns | every turn, 1 card | turn number |
-| 3: Upgraded | 6 turns | every turn, up to 2 cards | +1 from turn 3 |
-| 4: Optimized | 4 turns | every turn, up to 3 cards | +1 from turn 2, +2 from turn 4 |
-| 5: cEDH | any turn | every turn, up to 3 cards | +2 |
+| 1: Exhibition | 9 | every 6 turns | turn number |
+| 2: Battlecruiser | 8 | every turn, 1 card | turn number |
+| 3: Clash | 7 | every turn, up to 2 cards | +1 from turn 3 |
+| 4: High-Power | 5 | every turn, up to 3 cards | +1 from turn 2, +2 from turn 4 |
+| 5: Unlimited (incl. cEDH) | any turn | every turn, up to 3 cards | +2 |
 | Custom | | every N turns (you choose) | turn number |
 | Off (solitaire) | | never | |
 

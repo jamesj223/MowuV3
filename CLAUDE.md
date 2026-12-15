@@ -33,7 +33,7 @@ permanent: never effects that appear from nowhere (ADR-019). See ADR-018 and `do
 
 - **Precedence:** decisions recorded from ADR-013 onward override earlier ones, which were made by other LLMs
   and are often wrong. The owner prefers well-reasoned later decisions over earlier choices.
-- **Brackets** are quoted from Wizards' October 2025 Commander Brackets update (ADR-017). Don't paraphrase
+- **Brackets** are quoted from Wizards' Commander Brackets beta of December 14, 2026 (ADR-026). Don't paraphrase
   them or invent turn ranges. Event cadence and card scaling are our own tuning and are fair game to change.
 - **Game rules go in `src/logic/`** as pure functions with tests, not inside components or store actions.
 - **Before calling something done**, run `npm run lint`, `npm test` and `npm run build`, and for UI changes,

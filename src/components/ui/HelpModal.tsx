@@ -88,16 +88,17 @@ export const HelpModal: React.FC<HelpModalProps> = ({ isOpen, onClose }) => {
               <span>Commander Bracket System</span>
             </h3>
             <p className="text-xs text-neutral-400 leading-relaxed">
-              Brackets follow Wizards of the Coast's Commander Brackets (October 2025 update). Each
-              bracket sets how many turns you should expect to play before anyone wins or loses. The
-              victory screen shows that next to the turn you won on.
+              Brackets follow Wizards of the Coast's Commander Brackets (December 2026 beta). Each bracket
+              says roughly how many turns of setup to expect before anyone loses. The victory screen shows that
+              next to the turn you won on. Full "players expect" text and deck restrictions are in the New Game
+              dialog.
             </p>
             <ul className="text-xs text-neutral-400 mt-2 space-y-1 list-disc list-inside">
-              <li><strong className="text-emerald-400">Bracket 1: Exhibition</strong>: theme over power; at least 9 turns.</li>
-              <li><strong className="text-sky-400">Bracket 2: Core</strong>: unoptimized, low-pressure; at least 8 turns.</li>
-              <li><strong className="text-amber-400">Bracket 3: Upgraded</strong>: strong synergy, one-big-turn wins; at least 6 turns.</li>
-              <li><strong className="text-orange-400">Bracket 4: Optimized</strong>: lethal, consistent and fast; at least 4 turns.</li>
-              <li><strong className="text-rose-400">Bracket 5: cEDH</strong>: built for the cEDH metagame; any turn.</li>
+              <li><strong className="text-emerald-400">Bracket 1: Exhibition</strong>: thematic decks, rule of cool; around 9 turns.</li>
+              <li><strong className="text-sky-400">Bracket 2: Battlecruiser</strong>: low-pressure, telegraphed wins; around 8 turns.</li>
+              <li><strong className="text-amber-400">Bracket 3: Clash</strong>: consistent plans, regular disruption; around 7 turns.</li>
+              <li><strong className="text-orange-400">Bracket 4: High-Power</strong>: explosive threats, abrupt wins; around 5 turns.</li>
+              <li><strong className="text-rose-400">Bracket 5: Unlimited</strong>: no restrictions (includes cEDH); any turn.</li>
             </ul>
 
             <div className="mt-3 p-2.5 rounded-lg bg-neutral-950 border border-neutral-800 text-xs text-neutral-400">

@@ -160,13 +160,29 @@ describe('pickWeightedCard', () => {
 });
 
 describe('official bracket data', () => {
-  it('matches the Oct 2025 turn expectations', () => {
-    expect(Object.fromEntries(Object.values(COMMANDER_BRACKETS).map((b) => [b.id, b.minTurns]))).toEqual({
-      b1: 9, b2: 8, b3: 6, b4: 4, b5: null, custom: null, off: null,
+  it('matches the Dec 2026 names and turn expectations', () => {
+    expect(Object.fromEntries(Object.values(COMMANDER_BRACKETS).map((b) => [b.id, b.expectedTurns]))).toEqual({
+      b1: 9, b2: 8, b3: 7, b4: 5, b5: null, custom: null, off: null,
     });
+    expect(['b1', 'b2', 'b3', 'b4', 'b5'].map((b) => COMMANDER_BRACKETS[b as CommanderBracket].name)).toEqual([
+      'Bracket 1: Exhibition',
+      'Bracket 2: Battlecruiser',
+      'Bracket 3: Clash',
+      'Bracket 4: High-Power',
+      'Bracket 5: Unlimited',
+    ]);
   });
 
-  it('no longer ties Core (or any bracket) to precons', () => {
+  it('every real bracket has official expectations, a turn expectation and restrictions', () => {
+    for (const b of ['b1', 'b2', 'b3', 'b4', 'b5'] as CommanderBracket[]) {
+      const conf = COMMANDER_BRACKETS[b];
+      expect(conf.expectations.length, b).toBeGreaterThan(0);
+      expect(conf.turnExpectation, b).toBeTruthy();
+      expect(conf.restrictions.length, b).toBeGreaterThan(0);
+    }
+  });
+
+  it('no bracket is tied to precons', () => {
     for (const b of Object.values(COMMANDER_BRACKETS)) {
       expect(`${b.name} ${b.description}`.toLowerCase()).not.toContain('precon');
     }

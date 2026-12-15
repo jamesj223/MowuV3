@@ -91,7 +91,7 @@ export const GameOverModal: React.FC<GameOverModalProps> = ({ isOpen, onNewGame,
         <p className="text-sm text-neutral-400 mt-1">{getVictorySubtitle()}</p>
 
         {/* Bracket context: plain stats, no verdict. The player draws their own conclusions. */}
-        {bracketConfig.minTurns !== null && (
+        {bracketConfig.turnExpectation && (
           <div className="mt-4 w-full grid grid-cols-2 gap-2 text-xs">
             <div className="rounded-lg bg-neutral-950/70 border border-neutral-800 px-3 py-2">
               <span className="block text-[10px] uppercase font-mono text-neutral-500">Bracket</span>

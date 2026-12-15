@@ -30,7 +30,7 @@ export const GENERIC_CARDS: EventCardDefinition[] = [
     artFile: 'chump-blocker.png',
     category: 'creature',
     isPermanent: true,
-    maxBracket: 3, // too plain to show up at Optimized/cEDH
+    maxBracket: 3, // too plain to show up at High-Power/Unlimited
     minTurn: 1,
     basePower: 1,
     baseToughness: 1,

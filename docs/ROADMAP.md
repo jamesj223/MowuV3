@@ -12,8 +12,8 @@
 - **Docs**: the app README (`README.md`) covers hotkeys, project layout and how to add a card.
 
 ### Open questions
-1. ~~Bracket target turns~~ Resolved: official Oct 2025 wording and turn expectations (ADR-017).
-2. **Card scaling.** The per-bracket multipliers and formulas in `src/data/cards.ts` are untuned guesses. Intended feel: between solitaire goldfishing and a Forge/Arena-style bot; outside of Bracket 1 the bot does *something* every turn (ADR-018). Needs a design pass plus playtesting: which events suit which turn/bracket/deck, and how strongly they scale. The bracket `minTurns` give a target: a typical deck for a bracket should win a bit after that turn.
+1. ~~Bracket target turns~~ Resolved: official wording and turn expectations, now the Dec 14, 2026 beta (ADR-026).
+2. **Card scaling.** The per-bracket multipliers and formulas in `src/data/cards.ts` are untuned guesses. Intended feel: between solitaire goldfishing and a Forge/Arena-style bot; outside of Bracket 1 the bot does *something* every turn (ADR-018). Needs a design pass plus playtesting: which events suit which turn/bracket/deck, and how strongly they scale. The bracket `expectedTurns` (around 9 / 8 / 7 / 5) give the target: a typical deck for a bracket should win around that turn.
 3. ~~Help text~~ Resolved: no longer claims difficulty "matches" the brackets.
 
 ---

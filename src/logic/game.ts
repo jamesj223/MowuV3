@@ -192,7 +192,7 @@ export const canAutoContinue = (
 export const totalAttackPower = (attackers: AttackingCreature[]): number =>
   attackers.reduce((sum, a) => sum + a.power * a.count, 0);
 
-/** Power level 1–5 for card bracket ranges. Custom counts as Core (2). */
+/** Power level 1–5 for card bracket ranges. Custom counts as Battlecruiser (2). */
 export const bracketLevel = (bracket: CommanderBracket): number =>
   ({ b1: 1, b2: 2, b3: 3, b4: 4, b5: 5, custom: 2, off: 2 })[bracket];
 
