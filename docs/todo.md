@@ -69,15 +69,26 @@
       B2 median T6→T7, in band 17%→68%, SD 0.6→1.0; B3 median T5→T6, in band 38%→62%, SD 0.5→0.7. Still a bit
       fast at B3, so maybe slightly weaker B3 equipment.
     - *Scholar* (Control / Draw, not spellslinger): slow because nothing in his deck kills; he only wins via generic
-      creatures. Proposal: lessons also cost the player life (scaling by bracket), plus one finisher card (e.g. a
-      "Thesis Dragon" flyer, or "Final Exam: you lose life equal to the study counters on Scholar Mowu").
+      creatures. Refined proposal (owner, inspired by the *structure* of their Eligeth deck, not copying it): study
+      counters are his "card draw", with draw-matters payoffs:
+      - ping on study: "Whenever Scholar Mowu gets a study counter, you lose 1 life" (slow, steady clock);
+      - a scaling finisher, e.g. "Tome Golem": P/T = study counters on Scholar Mowu;
+      - maybe one more study source besides Study Group. No mill (the app can't track the player's library).
+      Gives three distinct "deny, then win" Mowus: Tax Collector locks you out, Archmage assembles a combo,
+      Scholar builds inevitability.
     - *Archmage*: no tutoring (there's no hand). "Paint by numbers": once a piece is available and affordable it's a
       priority play (like his commander), with per-piece min turns tuned so B4 assembles ~T4 and resolves ~T5.
-      Optional telegraphing cards ("Arcane Research: Mowu casts combo piece B next turn"), counterable.
+      Tutor design (countering the tutor must matter): combo pieces leave the random pool; the only way to get a
+      piece is a tutor *permanent*, e.g. "Arcane Research (piece B): at the beginning of Mowu's next upkeep,
+      sacrifice this and put combo piece B onto the battlefield". Counter it and the piece doesn't come (he must
+      tutor again later); destroy it before his upkeep, same. The only state is the visible Research card. The
+      planner treats "tutor for the next missing piece" as his priority play.
     - *Tax Collector*: slow kill turn is fine: his win is a lock-out (taxes / resource advantage), not damage.
       Possible extra sim metric: "tax pressure" (total tax per spell in play by the expected turn).
     - *Consistency*: owner wants Mowus not too varied in speed/power, but games shouldn't feel the same. Cause:
-      guaranteed engines (upkeep growth) make Mowus deterministic; draw-dependent ones swing widely. Proposal: a
+      guaranteed engines (upkeep growth) make Mowus deterministic; Mowus that depend on the planner's random card
+      picks swing widely. (Mowus have no hand or deck; owner explicitly doesn't want that simulated: that's what
+      Forge/Arena are for.) Proposal: a
       spread target alongside the turn band (e.g. middle 80% of games spanning ~2–4 turns), and report P90−P10.
       Levers: fewer guaranteed engines widen spread; priority plays/schedules narrow it.
 
