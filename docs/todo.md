@@ -53,6 +53,15 @@
   - Idea: mark Mowu's strongest cards as his own "Game Changers" (full wipes, Rule of Paw, Release the Hounds,
     combo pieces) and cap them with the official budgets: none at B1–B2, up to 3 at B3, up to 6 at B4, any at B5.
     Possibly by category (Disruption, Tutors, Resource Advantage, Permanent Fast Mana, Combo Pieces).
+  - **Fake fast mana cards (owner idea, 2026-12-15).** Replace (or mostly replace) the invisible B4–B5 ramp table
+    with mana permanents Mowu casts: budget = turn + mana from his permanents. Makes his acceleration answerable
+    (destroy the rock; fits ADR-019), matches "fast mana is the 3→4 line", and adds realistic variance. Gating:
+    a Sol Ring analogue in every bracket (Wizards keeps Sol Ring everywhere), ordinary ramp (signets) B2+,
+    permanent fast mana B4+ (count toward Mowu's Game Changer budget: ≤3 at B4, any at B5). Draft cards:
+    Sol Ring-a-Ding ({1}, +2), Mox Bone ({0}, +1), Ancient Kennel (land, +2), Chrome Muzzle ({0}, +1; Mecha),
+    Grim Doghouse ({2}, +3; Mecha), Gaea's Dog Bed (land, +1 per creature; Warlord), Treat Vault ({1}, +3 then
+    a turn off; B5 Archmage), Kibble Signet ({2}, +1; ordinary ramp), Dark Treatual (instant, +3 this turn;
+    Alchemist). Mowu plays rocks as soon as he can. Design together with the Game Changer budget idea above.
   - Note for reading playtests: new B4 High-Power = upper end of the old B3 ("3.5"), so Jodah ("strong 3 / weak
     4") most likely belongs at B4 now; B4 is the key bracket to test him at.
 
