@@ -76,13 +76,25 @@
       - maybe one more study source besides Study Group. No mill (the app can't track the player's library).
       Gives three distinct "deny, then win" Mowus: Tax Collector locks you out, Archmage assembles a combo,
       Scholar builds inevitability.
+      **Revision (owner, 2026-12-15): don't put the counters on Scholar himself** (single point of failure; his
+      counters vanish with him). Chosen direction: **Amass Knowledge**, like Amass/Army:
+      - "Amass Knowledge X: put X study counters on your Knowledge token; if you don't control one, first create a
+        0/0 Knowledge token." Any card can carry it, so it's a difficulty knob.
+      - Token protection scales by bracket (e.g. none B1–B2, ward 1 B3, ward 2 / hexproof B4–B5).
+      - Scholar Mowu accelerates it: start with "+1 extra study counter" rather than doubling (doubling compounds
+        and makes him swingy).
+      - Leaning: the token is a creature with P/T = study counters (it *is* the scaling finisher), with
+        **milestone** lessons that don't remove counters ("whenever it reaches 3, 6, 9… you discard a card at
+        random"). Ping-per-study-counter and scaling permanents key off the token.
+      - Power is split across two targets (token = progress, Scholar = accelerator). All effects are printed text
+        on permanents (ADR-019).
     - *Archmage*: no tutoring (there's no hand). "Paint by numbers": once a piece is available and affordable it's a
       priority play (like his commander), with per-piece min turns tuned so B4 assembles ~T4 and resolves ~T5.
-      Tutor design (countering the tutor must matter): combo pieces leave the random pool; the only way to get a
-      piece is a tutor *permanent*, e.g. "Arcane Research (piece B): at the beginning of Mowu's next upkeep,
-      sacrifice this and put combo piece B onto the battlefield". Counter it and the piece doesn't come (he must
-      tutor again later); destroy it before his upkeep, same. The only state is the visible Research card. The
-      planner treats "tutor for the next missing piece" as his priority play.
+      Tutor design (owner, 2026-12-15; replaces the tutor-permanent idea, since tutors are spells): his tutor is a
+      normal spell naming the next missing piece. Resolves: that piece is his priority play next turn. Countered:
+      he can't cast any combo piece this turn or next; after that, normal rules. Show both states in the combo
+      banner ("Mowu tutored for piece B: arrives next turn" / "Tutor countered: no combo pieces until turn N") so
+      the flag is telegraphed, not hidden.
     - *Tax Collector*: slow kill turn is fine: his win is a lock-out (taxes / resource advantage), not damage.
       Possible extra sim metric: "tax pressure" (total tax per spell in play by the expected turn).
     - *Consistency*: owner wants Mowus not too varied in speed/power, but games shouldn't feel the same. Cause:
