@@ -147,3 +147,10 @@
 - **Date**: 2026-12-15
 - **Decision**: Bracket data in `src/types/game.ts` is quoted verbatim from Wizards' Commander Brackets beta graphic of December 14, 2026: names (Exhibition, Battlecruiser, Clash, High-Power, Unlimited), "players expect" text, turn expectations ("Around 9 / 8 / 7 / 5 turns of setup before losing"; Unlimited "Games could end on any turn"), deck restrictions ("Unless agreed upon"), the "the difference is" steps (Synergy, Game Changers, Fast Mana, No Restrictions) and the expressive (1–3) / competitive (4–5) split. The turn expectation is now an approximate target (`expectedTurns`, shown as "~N turns"), no longer a minimum. Bracket ids `b1`–`b5` are unchanged, so saved games and match history need no migration. Supersedes ADR-017.
 - **Rationale**: Keep the app aligned with the official system; the owner supplied the graphic. Note for tuning: the Clash and High-Power targets moved later (6→7, 4→5 turns).
+- **From the accompanying article** ("Commander Brackets Beta Update – December 14, 2026", Gavin Verhey; text supplied by the owner):
+  - This is not a rename. The old Brackets 4 and 5 were **merged into the new Bracket 5 (Unlimited)**, which includes cEDH but isn't limited to it. The new **Bracket 4 (High-Power)** is carved out of the upper end of the old Bracket 3 ("high threes", "3.5"). Old "Upgraded" decks split between Battlecruiser (no Game Changers) and High-Power.
+  - Clash no longer allows Permanent Fast Mana Game Changers or two-card combos; fast mana is the 3 → 4 dividing line. Sol Ring is deliberately not on the list.
+  - Extra turns: the test is intent: "Do you intend to take more than one additional turn?" (heuristic: no more than one extra-turn card per deck). Two-card combo bans likewise mean combos you *intend*.
+  - Game Changers are now grouped into five categories: Disruption, Tutors, Resource Advantage, Permanent Fast Mana, Combo Pieces.
+  - Brackets are expectations, not rules; Wizards suggests choosing the bracket before building the deck.
+  - The app keeps the graphic's verbatim restriction wording; the points above explain intent.

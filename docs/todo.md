@@ -47,6 +47,15 @@
 
 ## Up Next
 
+- **Align Mowu's tuning with the Dec 2026 brackets (tuning pass).** See ADR-026.
+  - Fast mana is now the Clash → High-Power dividing line: decide deliberately that B3 Mowu has no "fast mana"
+    (his +1 ramp from turn 3 reads as ordinary ramp) and B4+ does (the +1/+2 ramp).
+  - Idea: mark Mowu's strongest cards as his own "Game Changers" (full wipes, Rule of Paw, Release the Hounds,
+    combo pieces) and cap them with the official budgets: none at B1–B2, up to 3 at B3, up to 6 at B4, any at B5.
+    Possibly by category (Disruption, Tutors, Resource Advantage, Permanent Fast Mana, Combo Pieces).
+  - Note for reading playtests: new B4 High-Power = upper end of the old B3 ("3.5"), so Jodah ("strong 3 / weak
+    4") most likely belongs at B4 now; B4 is the key bracket to test him at.
+
 - [x] Floating +/- numbers on the player's life total (friction batch).
 
 - [x] **Pup Soldiers can't block? (playtest 2026-11-18).** Done: Pup Soldiers and Toxic Spores can't block. Leaning yes: removes most blocking ambiguity in Warlord
