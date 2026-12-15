@@ -96,7 +96,7 @@
       normal spell, "Mowu searches for a combo piece" (no specific piece named, no banner, no "hand" for the player
       to track). Resolves: a missing piece is his priority play next turn. Countered: he can't cast combo pieces
       this turn or next; after that, normal rules. Put the lockout on the card as reminder text, e.g. "(If this
-      spell is countered, Mowu can't cast combo pieces this turn or next turn.)", so it's transparent without
+      spell is countered, Mowu won't cast combo pieces this turn or next turn... probably.)", so it's transparent without
       the app announcing anything.
     - *Tax Collector*: slow kill turn is fine: his win is a lock-out (taxes / resource advantage), not damage.
       Possible extra sim metric: "tax pressure" (total tax per spell in play by the expected turn).
