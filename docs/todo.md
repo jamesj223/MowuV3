@@ -62,6 +62,24 @@
   - **Consistency is inverted**: spread is tight for aggro Mowus at B2 (SD ~1) but wide for Archmage at B5 (SD
     2.2) and Scholar everywhere; officially higher brackets should be *more* consistent.
   - Interaction rises with bracket for every Mowu, as intended.
+  - **Owner responses (2026-12-15), for the tuning pass:**
+    - *B1 stays quiet*: a quiet themed opponent is the intended Exhibition experience, even if off the official
+      number. Not a tuning target.
+    - *Mecha-Mowu*: remove the upkeep +1/+1 trigger; grow through equipment only. What-if sim (same seed):
+      B2 median T6→T7, in band 17%→68%, SD 0.6→1.0; B3 median T5→T6, in band 38%→62%, SD 0.5→0.7. Still a bit
+      fast at B3, so maybe slightly weaker B3 equipment.
+    - *Scholar* (Control / Draw, not spellslinger): slow because nothing in his deck kills; he only wins via generic
+      creatures. Proposal: lessons also cost the player life (scaling by bracket), plus one finisher card (e.g. a
+      "Thesis Dragon" flyer, or "Final Exam: you lose life equal to the study counters on Scholar Mowu").
+    - *Archmage*: no tutoring (there's no hand). "Paint by numbers": once a piece is available and affordable it's a
+      priority play (like his commander), with per-piece min turns tuned so B4 assembles ~T4 and resolves ~T5.
+      Optional telegraphing cards ("Arcane Research: Mowu casts combo piece B next turn"), counterable.
+    - *Tax Collector*: slow kill turn is fine: his win is a lock-out (taxes / resource advantage), not damage.
+      Possible extra sim metric: "tax pressure" (total tax per spell in play by the expected turn).
+    - *Consistency*: owner wants Mowus not too varied in speed/power, but games shouldn't feel the same. Cause:
+      guaranteed engines (upkeep growth) make Mowus deterministic; draw-dependent ones swing widely. Proposal: a
+      spread target alongside the turn band (e.g. middle 80% of games spanning ~2–4 turns), and report P90−P10.
+      Levers: fewer guaranteed engines widen spread; priority plays/schedules narrow it.
 
 - **Align Mowu's tuning with the Dec 2026 brackets (tuning pass).** See ADR-026.
   - Fast mana is now the Clash → High-Power dividing line: decide deliberately that B3 Mowu has no "fast mana"
