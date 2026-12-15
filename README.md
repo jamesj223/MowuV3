@@ -107,6 +107,8 @@ npm run lint         # oxlint
 npm run build        # type-check + production build
 npm run placeholders # create a blank canvas for any card missing an image
 npm run placeholders -- --status  # which art files are still blank (see docs/ART-LIST.md)
+npm run simulate     # play every Mowu vs a "brick wall" thousands of times; writes docs/SIMULATION-REPORT.md
+                     # (options: SIM_GAMES, SIM_SEED, SIM_MAX_TURNS, SIM_BRACKETS=b3,b4, SIM_COMMANDERS=mecha)
 ```
 
 CI (`.github/workflows/ci.yml`) runs lint, tests and build on every push to `master` and on every pull request.
@@ -124,6 +126,7 @@ src/
   data/commanderCards.ts  each Mowu's commander card
   data/archetypeCards.ts  each Mowu's own cards, plus tokens
   logic/effects.ts     automatic card effects (counters, tokens, poison, life) and their undo
+  sim/                 brick-wall simulation (drives the real store) and its report
   components/          UI (counters, battlefield, modals, stats)
   hooks/useHotkeys.ts  keyboard shortcuts
 public/cards/          card art served at runtime (PNG)

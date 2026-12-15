@@ -10,7 +10,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "preview": "vite preview",
-    "placeholders": "node scripts/generate-placeholders.mjs"
+    "placeholders": "node scripts/generate-placeholders.mjs",
+    "simulate": "vitest run --config vitest.sim.config.ts"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",

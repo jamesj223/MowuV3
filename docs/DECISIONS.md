@@ -154,3 +154,12 @@
   - Game Changers are now grouped into five categories: Disruption, Tutors, Resource Advantage, Permanent Fast Mana, Combo Pieces.
   - Brackets are expectations, not rules; Wizards suggests choosing the bracket before building the deck.
   - The app keeps the graphic's verbatim restriction wording; the points above explain intent.
+
+## ADR-027: How We Check a Mowu Fits His Bracket
+- **Date**: 2026-12-15
+- **Decision**: Three layers, each answering a different question:
+  1. **Rules** (unit tests): Mowu's cards respect each bracket's restrictions (no combos below B4, no activated abilities, bracket ranges, etc.).
+  2. **Pace** (`npm run simulate`): every Mowu plays many seeded games against a "brick wall" player (40 life, does nothing) through the real game store. His kill turn (life, poison, commander damage or combo) is his fastest clock. Target band = the official "around N turns of setup before losing" ± 1 turn (owner's tolerance). The report gives min / P10 / median / mean / P90 / max / SD, % in band / too fast / too slow, kill routes, interaction cards cast by the expected turn, and cards per turn. Consistency (spread) is part of the bracket definitions too, so it's tracked, not eliminated.
+  3. **Feel** (owner playtests + match history): only real games show interaction and the player's own clock.
+  When the three agree we're reasonably confident; when they disagree, the gap shows where to look.
+- **Rationale**: The bracket system can't be proven, but our interpretation can be made explicit and measurable. The simulator drives the real store (no duplicate engine) and is reproducible by seed. Limitation: the brick wall ignores taxes, discard and other player-resolved disruption, so control Mowus look slower here than they play.

@@ -47,6 +47,22 @@
 
 ## Up Next
 
+- **Simulation findings (baseline 2026-12-15, `docs/SIMULATION-REPORT.md`).** Brick-wall kill turn vs the band
+  (official turns ± 1). Not acted on yet: plan changes after the current playtest round.
+  - **Warlord is the calibrated one**: in band at B2 (83%), B3 (93%), B4 (90%). Use as the reference.
+  - **Mecha-Mowu too fast**: median T6 at B2 (band 7–9), T5 at B3 (band 6–8); always commander damage (upkeep
+    growth + equipment). Matches the playtest suspicion.
+  - **Alchemist slightly fast at B3** (median T5, 50% too fast), spot on at B4 (99% in band).
+  - **Archmage too slow at B4**: combo median T9 (band 4–6); pieces arrive late/unreliably (no tutors).
+  - **Tax Collector a bit slow** (median T9–10 at B2–B4; wins by commander damage with a 3/3), **Scholar far too
+    slow and erratic** (median T13–14, SD ~5). Caveat: the brick wall ignores taxes/discard, so control Mowus look
+    slower than they play, but they still need a real finisher.
+  - **B1 Mowus are inert**: median T16–17 or survive (band 8–10). Casting only every 6 turns is too quiet even for
+    Exhibition's "around 9 turns".
+  - **Consistency is inverted**: spread is tight for aggro Mowus at B2 (SD ~1) but wide for Archmage at B5 (SD
+    2.2) and Scholar everywhere; officially higher brackets should be *more* consistent.
+  - Interaction rises with bracket for every Mowu, as intended.
+
 - **Align Mowu's tuning with the Dec 2026 brackets (tuning pass).** See ADR-026.
   - Fast mana is now the Clash → High-Power dividing line: decide deliberately that B3 Mowu has no "fast mana"
     (his +1 ramp from turn 3 reads as ordinary ramp) and B4+ does (the +1/+2 ramp).
