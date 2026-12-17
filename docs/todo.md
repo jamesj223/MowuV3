@@ -97,7 +97,9 @@
       to track). Resolves: a missing piece is his priority play next turn. Countered: he can't cast combo pieces
       this turn or next; after that, normal rules. Put the lockout on the card as reminder text, e.g. "(If this
       spell is countered, Mowu won't cast combo pieces this turn or next turn... probably.)", so it's transparent without
-      the app announcing anything.
+      the app announcing anything. The "probably" (owner) is deliberate wiggle room: the rule is guaranteed for now,
+      but the wording stays true if we later loosen it (e.g. at higher brackets or higher mana, letting a second
+      tutor chain straight into a piece) and covers edge cases or bugs.
     - *Tax Collector*: slow kill turn is fine: his win is a lock-out (taxes / resource advantage), not damage.
       Possible extra sim metric: "tax pressure" (total tax per spell in play by the expected turn).
     - *Consistency*: owner wants Mowus not too varied in speed/power, but games shouldn't feel the same. Cause:
